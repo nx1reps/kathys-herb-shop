@@ -8,8 +8,8 @@
   --color-terracotta: #B86B35;
   --color-terracotta-dark: #9D5828;
   --color-sage: #5C7466;
-  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
 }
 
 @layer base {
@@ -25,21 +25,11 @@
   }
 }
 
-/* Subtle linen & botanical paper warmth */
-.bg-parchment-texture {
-  background-color: #FAF7F2;
-  background-image:
-    radial-gradient(at 15% 15%, rgba(184, 107, 53, 0.05) 0px, transparent 55%),
-    radial-gradient(at 85% 20%, rgba(92, 116, 102, 0.07) 0px, transparent 50%),
-    radial-gradient(at 50% 90%, rgba(241, 236, 225, 0.8) 0px, transparent 60%);
-}
-
-/* Gentle scroll-reveal animation */
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateY(14px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reveal.is-visible {
